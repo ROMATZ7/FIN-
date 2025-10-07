@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>CONTRASEÑA </title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>🎁 Ventana Secreta</title>
+
+  <!-- Fuente -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet" />
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="grid"></div>
+  <div class="orbs"><div class="orb"></div><div class="orb"></div><div class="orb"></div></div>
+  <canvas id="confetti"></canvas>
+
+  <main class="wrap">
+    <section class="card" role="dialog" aria-labelledby="t">
+      <h1 class="title" id="t">Ventana Secreta <span class="heart">💙</span></h1>
+      <p class="subtitle">Introduce la contraseña para desvelar el mensaje. Pista: es una <em>frase</em> completa.</p>
+
+      <form id="form" autocomplete="off" novalidate>
+        <div class="field">
+          <label for="pwd">Contraseña</label>
+          <div class="input-row">
+            <input id="pwd" name="pwd" type="password" inputmode="text"
+                   placeholder="Escribe la frase secreta..." aria-describedby="hint" />
+            <button class="toggle" type="button" id="toggle" aria-label="Mostrar/ocultar contraseña">👁️</button>
+          </div>
+          <div class="hint" id="hint">Consejo: no importa mayúsculas/minúsculas ni espacios de más. 😉</div>
+        </div>
+
+        <button class="btn" type="submit">Desbloquear</button>
+        <div class="feedback" id="fb" aria-live="polite"></div>
+
+        <div class="footer">
+          <span class="date-pill">Disponible el 13/10/2025</span>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- Modal de éxito -->
+  <div class="modal" id="modal" aria-modal="true" role="alertdialog" aria-labelledby="mh" aria-describedby="md">
+    <div class="modal-card">
+      <button class="close" id="close" aria-label="Cerrar">✕</button>
+      <h2 id="mh">¡Acceso concedido! 🎉</h2>
+      <p id="md">
+        Se que estaras ansioso de saber cual es tu regalo, pero lamemto decepcionarte porque el regalo
+        solo estará disponible el 13/10/2025. Pero te daré una pista el numero que buscas contiene un 3
+      </p>
+    </div>
+  </div>
+
+  <!-- Lógica -->
+  <script src="app.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
